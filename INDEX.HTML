@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Web Page with Form</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Our Company</h2>
+            <p>We are a leading provider of innovative solutions in the tech industry.</p>
+            <ul>
+                <li>Founded in 2010</li>
+                <li>100+ employees worldwide</li>
+                <li>5 international offices</li>
+                <li>Award-winning services</li>
+            </ul>
+            <figure>
+                <img src="https://via.placeholder.com/400x200" alt="Our office building" width="400" height="200">
+                <figcaption>Our headquarters in San Francisco</figcaption>
+            </figure>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+             <img src="https://www.pexels.com/photo/brown-dog-walking-near-yellow-car-10543167/" width="300" height="200"="Sample placeholder image demonstrating form layout">
+             <br><br>
+           <audio controls>
+  <source src="Martha Mwaipaja - HATUFANANI (Official Video) [m0gVaRWBCs0].mp3" type="audio/mp3">
+  Your browser does not support the audio element.
+            </audio>
+<br><br>
+
+             <video controls width="800" poster="https://via.placeholder.com/800x450?text=Video+Thumbnail">
+                <source src="Morning Session.mp4" type="video/mp4">
+                <track kind="captions" src="sample.vtt" srclang="en" label="English">
+                Your browser does not support the video tag.
+            </video>
+
+             <table border="1" cellpadding="5" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Description</th>
+                        <th>Availability</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>Custom website solutions</td>
+                        <td>Worldwide</td>
+                    </tr>
+                    <tr>
+                        <td>Mobile Apps</td>
+                        <td>iOS and Android development</td>
+                        <td>North America, Europe</td>
+                    </tr>
+                    <tr>
+                        <td>Cloud Solutions</td>
+                        <td>Scalable cloud infrastructure</td>
+                        <td>Worldwide</td>
+                    </tr>
+                    <tr>
+                        <td>Data Analytics</td>
+                        <td>Business intelligence services</td>
+                        <td>North America</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="pricing">
+            <h2>Pricing Plans</h2>
+            <ol>
+                <li>
+                    <h3>Basic</h3>
+                    <p>$19/month</p>
+                    <ul>
+                        <li>10GB Storage</li>
+                        <li>5 Projects</li>
+                        <li>Basic Support</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Professional</h3>
+                    <p>$49/month</p>
+                    <ul>
+                        <li>50GB Storage</li>
+                        <li>Unlimited Projects</li>
+                        <li>Priority Support</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Enterprise</h3>
+                    <p>$99/month</p>
+                    <ul>
+                        <li>1TB Storage</li>
+                        <li>Unlimited Projects</li>
+                        <li>24/7 Support</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form id="contact-form" novalidate>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required minlength="3" placeholder="John Doe" autocomplete="name">
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email">
+                    </p>
+                    <p>
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890">
+                    </p>
+                    <p>
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob" max="2005-12-31">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Service Inquiry</legend>
+                    <p>
+                        <label for="service">Service Interest:</label>
+                        <select id="service" name="service" required>
+                            <option value="">--Please choose an option--</option>
+                            <option value="web">Web Development</option>
+                            <option value="mobile">Mobile Apps</option>
+                            <option value="cloud">Cloud Solutions</option>
+                            <option value="data">Data Analytics</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="budget">Budget Range:</label>
+                        <input type="range" id="budget" name="budget" min="1000" max="50000" step="1000" value="10000">
+                        <output for="budget" id="budget-value">10000</output>
+                    </p>
+                    <p>
+                        <label>Preferred Contact Method:</label>
+                        <input type="radio" id="contact-email" name="contact-method" value="email" checked>
+                        <label for="contact-email">Email</label>
+                        <input type="radio" id="contact-phone" name="contact-method" value="phone">
+                        <label for="contact-phone">Phone</label>
+                        <input type="radio" id="contact-none" name="contact-method" value="none">
+                        <label for="contact-none">No Preference</label>
+                    </p>
+                    <p>
+                        <label for="subscribe">Subscribe to Newsletter:</label>
+                        <input type="checkbox" id="subscribe" name="subscribe" checked>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Project Details</legend>
+                    <p>
+                        <label for="start-date">Project Start Date:</label>
+                        <input type="month" id="start-date" name="start-date">
+                    </p>
+                    <p>
+                        <label for="website">Current Website (if any):</label>
+                        <input type="url" id="website" name="website" placeholder="https://example.com">
+                    </p>
+                    <p>
+                        <label for="color">Brand Color:</label>
+                        <input type="color" id="color" name="color" value="#336699">
+                    </p>
+                    <p>
+                        <label for="file">Upload Requirements (PDF only):</label>
+                        <input type="file" id="file" name="file" accept=".pdf">
+                    </p>
+                    <p>
+                        <label for="message">Additional Information:</label>
+                        <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" placeholder="Tell us about your project..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="reset" value="Clear Form">
+                    <input type="submit" value="Submit Inquiry">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Our Company. All rights reserved.</p>
+        <address>
+            Contact us at: <a href="kingmusafuture@gmail.com">kingmusafuture@gmail.com</a>
+        </address>
+    </footer>
+
+    <script>
+        // Simple script to display range value (not validation)
+        document.getElementById('budget').addEventListener('input', function() {
+            document.getElementById('budget-value').value = this.value;
+        });
+    </script>
+</body>
+</html>
